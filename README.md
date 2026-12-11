@@ -1,9 +1,6 @@
 
-# **Hey, I'm Bia ☆**
+# **Hey, I'm Bia **
 
-### ☆ Professional napper
-### ☆ Passionate about Bubble Tea
-### ☆ Hobbies: Programming, watching anime, reading manga, gaming, listening to music and sleeping
 ### ☆ Location: Portugal
 
 ## Programmer:
